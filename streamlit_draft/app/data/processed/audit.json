@@ -1,0 +1,47 @@
+{
+  "input_rows": 8795,
+  "accepted_qc": [
+    "CheckedGood",
+    "CheckedCorrected"
+  ],
+  "cs_daily_confirmed": false,
+  "input_counts": {
+    "precipitation.csv": 2814,
+    "groundwater.csv": 3895,
+    "surfacewater.csv": 2086
+  },
+  "ignored_columns": {},
+  "times_without_offset_read_as_nepal_time": 0,
+  "invalid_times": 0,
+  "input_sites": 147,
+  "excluded_qc_rows": 21,
+  "quarantined_duplicate_rows": 4,
+  "numeric_coercions": {
+    "precip_mm": 0,
+    "gw_depth_m": 0,
+    "water_flow_cms": 0,
+    "wq_temp_c": 0,
+    "wq_ec_uscm": 0,
+    "wq_tds_ppm": 0,
+    "wq_ph": 0,
+    "water_level_m": 1
+  },
+  "invalid_precip_mm": 0,
+  "invalid_gw_depth_m": 0,
+  "invalid_water_flow_cms": 0,
+  "invalid_wq_temp_c": 0,
+  "invalid_wq_ec_uscm": 0,
+  "invalid_wq_tds_ppm": 0,
+  "invalid_wq_ph": 1,
+  "invalid_water_level_m": 0,
+  "stations_without_accepted_values": 0,
+  "missing_coordinates": 0,
+  "valid_long_values": 12241,
+  "input_sha256": {
+    "precipitation.csv": "0d8c9d60bae9a0540e81801e4c49caf57d0b24198ec618065087a2fd3ab292c7",
+    "groundwater.csv": "948479315c53cc960454aae473eebc58bd6421aeadd19310bd3629839897846d",
+    "surfacewater.csv": "2d47f8cba62eef473437920707ccea4399cb981220b1c76ad4846a718cf57b7c",
+    "tipping_bucket_template.csv": "2e9aff620e79ab42943edb3686a4e59e4a2c8ad10da00dc66678c4e2b355634f"
+  },
+  "built_utc": "2026-12-02T09:43:02.028083+00:00"
+}
