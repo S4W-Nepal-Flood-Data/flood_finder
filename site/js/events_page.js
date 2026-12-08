@@ -90,6 +90,8 @@ document.getElementById("event-summary").textContent =
     eventSummaries[event.event_id] ||
     "An event summary is being prepared.";
     // Original evidence links for each flood event.
+
+    /*
 const eventSources = {
     "FLOOD-2023-002": [
         {
@@ -106,6 +108,7 @@ const eventSources = {
         }
     ]
 };
+*/
 
 // Display sources only on the Flood Events page.
 const sourcesContainer = document.getElementById("event-sources");

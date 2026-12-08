@@ -671,48 +671,50 @@ const imageURL = candidateImageURL &&
                     appendPopupVideo(media, videoURL, title);
                 }
             }
-// Display additional evidence links for individual observations.
-if (
-    !isEvent &&
-    properties.observation_id !== "SPONSOR-037" &&
-    false
-) {
-    const urls = String(properties.additional_source_urls)
-        .split("|")
-        .map(url => url.trim())
-        .filter(Boolean);
+/*
+    // Display additional evidence links for individual observations.
+    if (
+        !isEvent &&
+        properties.observation_id !== "SPONSOR-037" &&
+        false
+    ) {
+        const urls = String(properties.additional_source_urls)
+            .split("|")
+            .map(url => url.trim())
+            .filter(Boolean);
 
-    const validURLs = [...new Set(urls)].filter(url => {
-        const parsed = getPopupURL(url);
-        return parsed && !isBrokenGooglePhotosURL(parsed);
-    });
-
-    if (validURLs.length > 0) {
-        const section = document.createElement("div");
-        section.className = "additional-evidence";
-        section.style.cssText =
-            "margin-top:12px;font-size:13px;line-height:1.7;";
-
-        const heading = document.createElement("strong");
-        heading.textContent = "Additional evidence";
-        section.appendChild(heading);
-
-        validURLs.forEach((url, index) => {
-            const wrapper = document.createElement("div");
-            const anchor = document.createElement("a");
-
-            anchor.href = getPopupURL(url).href;
-            anchor.target = "_blank";
-            anchor.rel = "noopener noreferrer";
-            anchor.textContent = `View evidence ${index + 1}`;
-
-            wrapper.appendChild(anchor);
-            section.appendChild(wrapper);
+        const validURLs = [...new Set(urls)].filter(url => {
+            const parsed = getPopupURL(url);
+            return parsed && !isBrokenGooglePhotosURL(parsed);
         });
 
-        content.appendChild(section);
+        if (validURLs.length > 0) {
+            const section = document.createElement("div");
+            section.className = "additional-evidence";
+            section.style.cssText =
+                "margin-top:12px;font-size:13px;line-height:1.7;";
+
+            const heading = document.createElement("strong");
+            heading.textContent = "Additional evidence";
+            section.appendChild(heading);
+
+            validURLs.forEach((url, index) => {
+                const wrapper = document.createElement("div");
+                const anchor = document.createElement("a");
+
+                anchor.href = getPopupURL(url).href;
+                anchor.target = "_blank";
+                anchor.rel = "noopener noreferrer";
+                anchor.textContent = `View evidence ${index + 1}`;
+
+                wrapper.appendChild(anchor);
+                section.appendChild(wrapper);
+            });
+
+            content.appendChild(section);
+        }
     }
-}
+    */
             marker.bindPopup(content, {
                 className: "custom-popup",
                 maxWidth: 550,
