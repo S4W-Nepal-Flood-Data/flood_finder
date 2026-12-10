@@ -5,3 +5,4 @@ __pycache__/
 app/data/layers/rivers.geojson
 app/data/layers/wards.geojson
 app/data/layers/watersheds.geojson
+streamlit_draft.zip
